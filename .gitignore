@@ -1,1 +1,25 @@
-notebooks/01_eda_run1_outputs.ipynb*.docx
+# company document and local assistant files
+*.docx
+BRIEF.md
+CLAUDE.md
+.claude/
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# old backup and draft reports
+notebooks/01_eda_run1_outputs.ipynb
+report_*.pdf
+
+# data, weights, LaTeX build files
+*.pt
+*.safetensors
+*.parquet
+report/latex/*.aux
+report/latex/*.log
+report/latex/*.out
+report/latex/*.fls
+report/latex/*.fdb_latexmk
+__pycache__/
+.ipynb_checkpoints/
