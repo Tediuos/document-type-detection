@@ -4,7 +4,7 @@ Classifying scanned document pages into six types (AD, Hand-Written, Invoice-Doc
 
 Author: Mohamed Yassine AOUIDET. AXA internship, Case Study 1: Document Type Detection.
 
-- **Full report:** [`Case_Study1_AXA_AOUIDET_MohamedYassine.pdf`](report/Case_Study_1_Final_Report.pdf)
+- **Full report:** [`Case_Study1_AXA_AOUIDET_MohamedYassine.pdf`](Case_Study1_AXA_AOUIDET_MohamedYassine.pdf)
 - **One summary per task:** [`results/`](results/)
 
 ## Results
